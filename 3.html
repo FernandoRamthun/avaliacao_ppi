@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandeiras com CSS</title>
+    <style>
+        /* Reset e estilos gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .nav-bandeiras {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .nav-bandeiras a {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 8px 16px;
+            background-color: #075e54;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .nav-bandeiras a:hover {
+            background-color: #064940;
+        }
+
+        /* Classe base para todas as bandeiras */
+        .bandeira {
+            width: 300px;
+            height: 200px;
+            margin: 40px auto;
+            border: 2px solid #333;
+            position: relative;
+        }
+
+        /* Bandeira do Japão */
+        #japao {
+            background-color: white;
+        }
+
+        #japao .circulo {
+            width: 100px;
+            height: 100px;
+            background-color: #bc002d;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Bandeira da Alemanha */
+        #alemanha {
+            background: linear-gradient(to bottom, 
+                #000000 0%, #000000 33%, 
+                #dd0000 33%, #dd0000 66%, 
+                #ffce00 66%, #ffce00 100%);
+        }
+
+        /* Bandeira da França */
+        #franca {
+            background: linear-gradient(to bottom, 
+                #0400fc 0%, #1900f8 33%, 
+                #ffffff 33%, #ffffff 66%, 
+                #f00505 66%, #fa0000 100%);
+        }
+
+        
+
+       
+
+        .voltar-topo {
+            display: block;
+            text-align: center;
+            margin: 30px auto;
+            padding: 10px 20px;
+            background-color: #075e54;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            width: 150px;
+        }
+
+        .voltar-topo:hover {
+            background-color: #064940;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 50px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌍 Bandeiras com CSS</h1>
+    
+    <div class="nav-bandeiras">
+        <a href="#japao">Bandeira Japão</a>
+        <a href="#alemanha">Bandeira Alemanha</a>
+        <a href="#franca">Bandeira França</a>
+    </div>
+
+    <h2>Bandeira do Japão</h2>
+    <div id="japao" class="bandeira">
+        <div class="circulo"></div>
+    </div>
+
+    <h2>Bandeira da Alemanha</h2>
+    <div id="alemanha" class="bandeira"></div>
+
+    <h2>Bandeira da franca</h2>
+    <div id="franca" class="bandeira"></div>
+
+
+    <a href="#" class="voltar-topo">↑ Voltar ao Topo</a>
+    <div style="text-align: center; margin: 20px;">
+    <a href="index.html">Voltar as atividades</a>
+</div>
+</body>
+</html>

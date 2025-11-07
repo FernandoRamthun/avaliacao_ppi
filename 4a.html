@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slide Show com Flex e Transition</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a2a6c);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .bandeira {
+            width: 300px;
+            height: 200px;
+            margin: 40px auto;
+            border: 2px solid #333;
+            position: relative;
+        }
+
+        #bola .circulo {
+            width: 100px;
+            height: 100px;
+            background-color: #f70505;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;            
+        }
+        #losango .losango {
+            width: 180px;
+            height: 180px;
+            background-color: #fedd00;
+            position: flex;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(45deg);
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div id="bola" >
+        <div class="circulo"></div>
+        <div id="losango" >
+        <div class="losango"></div>
+        
+    </div>
+    </div>
+
+       
+
+        
+</body>
+</html>
